@@ -23,3 +23,8 @@
 /public/assets/
 /assets/vendor/
 ###< symfony/asset-mapper ###
+
+###> Docker ###
+# Variables reales de Docker (contraseñas): NO se suben a Git
+/.env.docker
+###< Docker ###
